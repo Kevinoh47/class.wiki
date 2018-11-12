@@ -11,7 +11,7 @@ Thus a City table might be used to store a list of cities with city-specific inf
 
 Data is thus broken down to its most granular, and least repeatable. If there is only one entry for "Spokane", it can only be misspelled once. If the City Council decides to rename the city to "Spokaloo", it only need be updated in one place.
 
-So relational databases are optimized for data integrity, and for transactional integrity. By contrast, no SQL databases tend to be optimized for speed of access. Sometimes called document databases, NoSQL databases is saved as it is used, usually as a semi-structured "document".  So they are good at storing hierarchical data in a document. 
+So relational databases are optimized for data integrity, and for transactional integrity. By contrast, no SQL databases tend to be optimized for speed of access. Sometimes called document databases, NoSQL databases tend to save data as it is used or queried, usually as a semi-structured "document".  As documents, they are good at storing hierarchical data -- you don't have to do a bunch of tricky hierarchical operations to join the data together -- it is already saved as a single document. 
 
 In general, NoSQL databases are easily scalable in a "horizontal" fashion, simply by adding more servers. This tends to be harder to do for SQL databases. 
 
