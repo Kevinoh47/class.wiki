@@ -1,3 +1,8 @@
+Today's readings include:
+
+https://www.thegeekstuff.com/2014/01/sql-vs-nosql-db/?utm_source=tuicool
+https://highlyscalable.wordpress.com/2012/03/01/nosql-data-modeling-techniques/
+
 SQL refers to relational databases such as Microsoft SQL, MySQL, or Postgres. Relational databases store data in tables made of columns which describe the data, and rows which contain a single record in the table populating data for each column.
 
 Relational databases generally strive to break down information into each table at its most granular level, and "relate" that data to other data stored in other tables by means of "referential integrity", typically a "foreign key." 
@@ -9,3 +14,4 @@ Data is thus broken down to its most granular, and least repeatable. If there is
 So relational databases are optimized for data integrity, and for transactional integrity. By contrast, no SQL databases tend to be optimized for speed of access. Sometimes called document databases, NoSQL databases is saved as it is used, usually as a semi-structured "document".  So they are good at storing hierarchical data in a document. 
 
 In general, NoSQL databases are easily scalable in a "horizontal" fashion, simply by adding more servers. This tends to be harder to do for SQL databases. 
+
