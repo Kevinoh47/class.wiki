@@ -6,4 +6,13 @@ provides a really clear explanation of some data structures that are anything bu
 
 A Binary Tree is a data structure somewhat similar to a linked list, where nodes use pointers to connect to the other nodes. Linked lists typically have one link; there are also doubly linked lists, where the nodes point forward and backward.
 
-With a binary tree, their are two child links.
+With a binary tree, any node has the possibilty of up to two child link -- node.left and node.right. Whereas in a linked list the first node is called "the head", in a tree the first node is called "the root." Subsequent nodes form the branches; any node without any child nodes at all is called a "leaf" node. 
+
+When drawing trees, we start at the root, and draw connection nodes below it, going down. Lines connecting the nodes are called "edges." 
+
+A Binary Search Tree is a specialized binary tree. It is created following rules which optimize it for searching. Any new value is compared to first the root. If it is less than the root, it goes to the left; more than the root, it goes to the right. It follows the edges until it reaches an appropriate slot, whether on a current leaf node, or a node with only one following edge. 
+
+By creating rules in this way for inserting nodes, the "BST" optimizes for searches later on. Whereas the BigO for time for a search of a linked list is O(n), a BST search is only O(logn), because each iteration of the search effectively cuts the remaining nodes to search in half. 
+
+There are several strategies for traversing a binary tree. These are not immediately intuitive. They tend to use recursion, putting nodes on the call stack in various orders, where they are then retrieved/popped off in specific ways. The "inOrder" strategy will return the BST set of values in order, from smallest to largest.
+ 
