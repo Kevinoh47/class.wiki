@@ -1,12 +1,12 @@
 Readings include:
 
-https://en.wikipedia.org/wiki/Basic_access_authentication
-https://jwt.io/introduction/
-https://www.owasp.org/index.php/Authentication_Cheat_Sheet
+* https://en.wikipedia.org/wiki/Basic_access_authentication
+* https://jwt.io/introduction/
+* https://www.owasp.org/index.php/Authentication_Cheat_Sheet
 
 To bookmark include:
-https://www.npmjs.com/package/bcrypt
-https://www.npmjs.com/package/jsonwebtoken
+* https://www.npmjs.com/package/bcrypt
+* https://www.npmjs.com/package/jsonwebtoken
 
 
 From the Authentication Cheat Sheet: 
