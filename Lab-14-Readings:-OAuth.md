@@ -12,5 +12,10 @@ OAuth1 is not a suitable solution for native apps, mobile apps, or devices such 
 
 OAuth1 also does not scale well, whereas OAuth2 does. Also improving on OAuth1, OAuth2 supports the separation of the steps of obtaining user authorization, and handling API calls.
 
-OAuth1 was also more confusing to implement because it required ebcrypting the signing requests, which was difficult. OAuth2 bypasses this complexity by relying on HTTPS for all communication between browsers, clients, and the API. OAuth2 is the current defacto standard.  
+OAuth1 was also more confusing to implement because it required ebcrypting the signing requests, which was difficult. OAuth2 bypasses this complexity by relying on HTTPS for all communication between browsers, clients, and the API. OAuth2 is the current defacto standard.  Google uses OAuth2. With OAuth2, users can share data with an application, but keep user names, passwords, or other information private.
+
+Access tokens should be be sent via the authorization header rather than as part of the URI string for security reasons. (URIs can end up in unsecured log files, for instance.)
+
+
+
 
