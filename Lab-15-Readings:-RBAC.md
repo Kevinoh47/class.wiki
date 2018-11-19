@@ -23,12 +23,12 @@ The user is authenticated, then activated in a role with associated permissions.
 
 ## Benefits of RBAC
 
-Policy is associated to roles, not persons. So persons coming and going and changing roles has no effect on policy.
+* Policy is associated to roles, not persons. So persons coming and going and changing roles has no effect on policy.
 
-Design principle: always execute with least privilege available. RBAC gives us the ability to control easily for least privilege.
+* Design principle: always execute with least privilege available. RBAC gives us the ability to control easily for least privilege.
 
-Roles can be designed in a hierarchy in which higher level roles subsume permissions of lower level roles.
+* Roles can be designed in a hierarchy in which higher level roles subsume permissions of lower level roles.
 
-The assignment of access rights becomes systematic and repeatable.
+* The assignment of access rights becomes systematic and repeatable.
 
-Auditing security rights is much easier.
+* Auditing security rights is much easier.
