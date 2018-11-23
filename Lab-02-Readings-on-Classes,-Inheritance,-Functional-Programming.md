@@ -30,8 +30,6 @@ https://medium.freecodecamp.org/functional-programming-in-js-with-practical-exam
 
 > Essentially, FP asks us to wrap virtually everything in functions, write lots of small reusable functions and simply call them one after the other to get the result like: (func1.func2.func3) or in a compose fashion, like: func1(func2(func3())).
 
-The article https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this gets into how the **this** keyword is used in JS, including differences added in ES6. Most of the time, the value of this is determined by the context in which the function that contains the this is called. In ES6 arrow functions, however, this is always determined by the lexical scope of the arrow function, rather than the calling context. This makes understanding what the this represents much easier; however, as the author of This & Object Prototypes
-***
-, Kyle Simpson, contends, we do ourselves no favors by punting on understanding how the calling context of a function can determine our this value.
+The article https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this gets into how the **this** keyword is used in JS, including differences added in ES6. Most of the time, the value of this is determined by the context in which the function that contains the this is called. In ES6 arrow functions, however, this is always determined by the lexical scope of the arrow function, rather than the calling context. This makes understanding what the this represents much easier; however, as the author of _This & Object Prototype_, Kyle Simpson, contends, we do ourselves no favors by punting on understanding how the calling context of a function can determine our this value.
 
 
