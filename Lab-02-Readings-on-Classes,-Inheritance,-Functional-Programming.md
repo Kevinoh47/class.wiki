@@ -16,6 +16,10 @@ One of the things that makes JavaScript so versatile and expressive is the fact 
 
 With a delegate prototype, a new object gets a reference to the protypical object. So if a property does not exist locally on the new object, if you try to access that property, JS will look locally and not find it. But then it will look up the prototype chain to see if that property exists on the prototype.
 
-Delegating methods in this way preserves memory resources, since one copy is shared among all instances.
+Delegating methods in this way preserves memory resources, since one copy is shared among all instances. However, you don't want to use delegation when also storing state. If you try store state in one instance, another instance could change the underlying state for every instance of the prototype. State must be saved in a separate copy.
+
+Ways to manage inheritance with retaining references to the originating object include concatenating, cloning, and mixins. Use cloning to store state. This is done with the Object.assign({}) syntax. 
+
+ 
 
 
