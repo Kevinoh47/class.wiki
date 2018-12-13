@@ -23,5 +23,9 @@ The developer builds encapsulated components that manage their own state. The UI
 
 Component logic is not written in templates -- it is just written in JS. 
 
+React uses a syntax extention to JavaScript called JSX. The syntax looks like HTML but is not. 
+
+The JSX documentation states that the design goal that this supports is separation of concerns. Markup and JavaScript are melded in one, allowing the software engineer to avoid having separate files of different languages. 
+
 
 
