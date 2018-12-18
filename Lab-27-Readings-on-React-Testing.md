@@ -27,6 +27,8 @@ Enzyme is the airbnb-supported framework for testing react. It supports static r
 
 Jest supports snapshot testing, which allows the developer to prevent unwanted changes from one checkin to the next.
 
+Selenium, Webdriver and Nightmare are browser automation tools for integration tests, possibly even acceptance tests as well.  Webdriver is a tool also made by Selenium, for binding commands, works with a variety of tools, and touts its synchronous command handling. Nightmare sports a simple English language interface. 
+
 
 
 
