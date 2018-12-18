@@ -29,6 +29,8 @@ Jest supports snapshot testing, which allows the developer to prevent unwanted c
 
 Selenium, Webdriver and Nightmare are browser automation tools for integration tests, possibly even acceptance tests as well.  Webdriver is a tool also made by Selenium, for binding commands, works with a variety of tools, and touts its synchronous command handling. Nightmare sports a simple English language interface. 
 
+For now at least, our tests leverage the enzyme framework for rendering react fragments, and jest for making test assertions. 
+
 
 
 
