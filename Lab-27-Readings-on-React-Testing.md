@@ -7,13 +7,13 @@
 * https://medium.com/@jeffreyrussom/react-continuous-deployments-with-aws-codepipeline-f5034129ff0e
 * https://medium.freecodecamp.org/how-to-continuously-deploy-a-static-website-in-style-using-github-and-aws-3df7ecb58d9c
 
-and also:
+### and also:
 
 * https://www.seleniumhq.org/
 * http://webdriver.io/
 * http://www.nightmarejs.org/
 
-bookmark:
+### bookmark:
 
 * https://airbnb.io/enzyme/docs/api/
 * http://www.nightmarejs.org/
