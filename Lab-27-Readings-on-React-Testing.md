@@ -1,0 +1,24 @@
+## Readings include:
+
+https://airbnb.io/enzyme/docs/api/render.html
+https://airbnb.io/enzyme/docs/api/shallow.html
+https://airbnb.io/enzyme/docs/api/mount.html
+https://jestjs.io/docs/en/snapshot-testing
+https://medium.com/@jeffreyrussom/react-continuous-deployments-with-aws-codepipeline-f5034129ff0e
+https://medium.freecodecamp.org/how-to-continuously-deploy-a-static-website-in-style-using-github-and-aws-3df7ecb58d9c
+
+and also:
+https://www.seleniumhq.org/
+http://webdriver.io/
+http://www.nightmarejs.org/
+
+bookmark:
+https://airbnb.io/enzyme/docs/api/
+http://www.nightmarejs.org/
+http://aws.amazon.com/
+
+Unfortunately, I find the airbnb documentation to be poorly written, poorly organized, and lacking context. 
+
+
+
+
