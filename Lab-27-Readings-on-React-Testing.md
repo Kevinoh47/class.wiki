@@ -19,9 +19,11 @@ bookmark:
 * http://www.nightmarejs.org/
 * http://aws.amazon.com/
 
+## Notes on the Readings
+
 Unfortunately, I find the airbnb documentation to be poorly written, poorly organized, and lacking context. 
 
-Enzyme is the airbnb-supported framework for testing react. It supports static rendering, shallow rendering (useful for unit tests), and full rendering via the mount method, which allows for greater depth of assertions.  
+Enzyme is the airbnb-supported framework for testing react. It supports static rendering for analyzing the html structure, shallow rendering (useful for unit tests), and full rendering via the mount method, which allows for greater depth of assertions.  
 
 Jest supports snapshot testing, which allows the developer to prevent unwanted changes from one checkin to the next.
 
