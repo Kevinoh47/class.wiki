@@ -1,2 +1,2 @@
-well... I thought I had other pages here. They seem to have been lost.
+Some blog posts on what we are studying in Code Fellows 401.
 
