@@ -42,7 +42,20 @@ React processes this code in the following manner:
 4. React DOM efficiently updates the DOM to match `<h1>Hello, Sara</h1>`.
 
 ### State
-React components should manage their own internals, so that they can be fully encapsulated. To make this happen, **State** is added to the component. State is fully private and managed by the component. To add state to a React component, the component must be created as a class. The class must extend React.Component. Inside it should be a single Render() function call. Inside should be a return statement that includes the body of the previous function(if you are converting a function component to a class component). Finally, the props reference needs to be "this.props..." rather than just "props..." 
+React components should manage their own internals, so that they can be fully encapsulated. To make this happen, **State** is added to the component. State is fully private and managed by the component. 
+
+To add state to a React component, the component must be created as a class.  The class must extend React.Component and contain a constructor that takes an input parameter of props, calls the base constructor super('props'), and sets this.state to some aspect of the props that were passed in, like so:
+
+`constructor(props) {`
+    `super(props);`
+    `this.state = {date: new Date()};`
+  `}`
+
+The only place where this.state can be assigned is inside the constructor.
+
+Also inside the class should be a single Render() function call, that issues a return statement that uses state. 
+
+To manage resources used by components efficiently, React includes methods to mount and unmount resources as the component is used. So if a component uses a timer, that timer is created and destroyed in the lifecycle of the component. The componentDidMount() method runs after the component output has been rendered to the DOM, and can be used for such things as setting up a timer. The timer would later be destroyed with the componentWillUnmount() method. If a component with this method is removed from the DOM, React calls the componentWillUnmount()lifecycle method.
 
 
 
