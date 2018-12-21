@@ -8,6 +8,7 @@ https://reactjs.org/docs/components-and-props.html
 
 ## Notes on Reading
 
+### Components and Props
 Here is a big idea that I hadn't quite grokked before the readings: 
 
 "Conceptually, components are like JavaScript functions. They accept arbitrary inputs (called “props”) and return React elements describing what should appear on the screen." 
@@ -37,8 +38,11 @@ React processes this code in the following manner:
 
 1. The ReactDOM.render() method is called with the <Welcome name="Sara" /> element.
 2. React calls the Welcome component with {name: 'Sara'} as the props.
-3. The Welcome component returns a <h1>Hello, Sara</h1> element as the result.
-4. React DOM efficiently updates the DOM to match <h1>Hello, Sara</h1>.
+3. The Welcome component returns a `<h1>Hello, Sara</h1>` element as the result.
+4. React DOM efficiently updates the DOM to match `<h1>Hello, Sara</h1>`.
+
+### State
+React components should manage their own internals, so that they can be fully encapsulated. To make this happen, **State** is added to the component. State is fully private and managed by the component. To add state to a React component, the component must be created as a class. The class must extend React.Component. Inside it should be a single Render() function call. Inside should be a return statement that includes the body of the previous function(if you are converting a function component to a class component). Finally, the props reference needs to be "this.props..." rather than just "props..." 
 
 
 
