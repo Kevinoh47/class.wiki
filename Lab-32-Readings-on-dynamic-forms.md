@@ -2,6 +2,11 @@
 * https://codesandbox.io/s/l988k9x8n9
 * https://codesandbox.io/s/0q6wq20p20
 
+## Class 32 Videos
+* https://www.youtube.com/watch?v=Zv1uD0Wuotk&t=0s&index=59&list=PLVngfM2hsbi-byGyXDPSaTHPu2GtQKKs1
+* https://www.youtube.com/watch?v=Zv1uD0Wuotk&t=0s&index=59&list=PLVngfM2hsbi-byGyXDPSaTHPu2GtQKKs1
+* https://www.youtube.com/watch?v=PSL7okU9T6I&t=0s&list=PLVngfM2hsbi-byGyXDPSaTHPu2GtQKKs1&index=61
+
 ## Readings include:
 
 * https://www.codementor.io/blizzerand/building-forms-using-react-everything-you-need-to-know-iz3eyoq4y
