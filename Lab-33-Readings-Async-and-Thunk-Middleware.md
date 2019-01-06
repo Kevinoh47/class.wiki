@@ -8,7 +8,7 @@ https://github.com/reduxjs/redux-thunk
 ### This is interesting:
 https://stackoverflow.com/questions/34570758/why-do-we-need-middleware-for-async-flow-in-redux
 
-Notes
+## Notes
 
 A useful summary of the problem in the alligator.io article: 
 
