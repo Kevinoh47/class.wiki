@@ -4,8 +4,8 @@
 
 ## Class 32 Videos
 * https://www.youtube.com/watch?v=Zv1uD0Wuotk&t=0s&index=59&list=PLVngfM2hsbi-byGyXDPSaTHPu2GtQKKs1
-* https://www.youtube.com/watch?v=Zv1uD0Wuotk&t=0s&index=59&list=PLVngfM2hsbi-byGyXDPSaTHPu2GtQKKs1
 * https://www.youtube.com/watch?v=PSL7okU9T6I&t=0s&list=PLVngfM2hsbi-byGyXDPSaTHPu2GtQKKs1&index=61
+* https://www.youtube.com/channel/UCteDoxKKIhLSegoAmbmSkYQ
 
 ## Readings include:
 
@@ -13,6 +13,7 @@
 * (and a link to a nice demo sandbox: https://codesandbox.io/embed/x8omy0p9z)
 * https://channel9.msdn.com/Events/MIX/MIX10/EX03
 * https://www.youtube.com/watch?v=aO5fLLHj55k
+* https://www.youtube.com/watch?v=hPS7LUW7SlA
 * https://redux-form.com/8.1.0/
 * https://github.com/mozilla-services/react-jsonschema-form
 * https://mozilla-services.github.io/react-jsonschema-form/
