@@ -8,6 +8,8 @@ https://github.com/reduxjs/redux-thunk
 ### This is interesting:
 https://stackoverflow.com/questions/34570758/why-do-we-need-middleware-for-async-flow-in-redux
 
+Also the class notes provide a useful introduction to thunk middleware:
+https://github.com/codefellows-seattle-javascript-401n7/class/tree/master/33-remote-apis
 ## Notes
 
 A useful summary of the problem in the alligator.io article: 
