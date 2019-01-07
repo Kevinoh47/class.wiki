@@ -21,6 +21,8 @@ First comment react-jsonschema-form is brilliant -- watching John's demo, I thou
 
 React recommends using controlled rather than uncontrolled forms, since uncontrolled forms open a back door to the DOM.
 
+One question that I have: nearly all the examples I see on line use a line to bind the functions that manage state to the class. But in John's demos and classes, i don't believe he has used this more than once. Sometimes it seems necessary and sometimes not. In some of my work, if I comment this out, state isn't updated; in others it doesn't seem to matter. Why?
+
 Here is a link to an article on Stateful vs Stateless React components: https://code.tutsplus.com/tutorials/stateful-vs-stateless-functional-components-in-react--cms-29541
 
 
