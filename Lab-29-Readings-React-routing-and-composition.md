@@ -2,6 +2,8 @@
 
 * https://medium.freecodecamp.org/these-are-the-concepts-you-should-know-in-react-js-after-you-learn-the-basics-ee1d2f4b8030
 
+### Notes
+
 The article begins discussing the lifecycle of react components, and where various methods live in that lifecycle.
 
 We then revisit what a react higher order component is.
