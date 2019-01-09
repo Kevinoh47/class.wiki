@@ -1,6 +1,9 @@
-## Readings include
+### Readings include
 
 * https://medium.freecodecamp.org/these-are-the-concepts-you-should-know-in-react-js-after-you-learn-the-basics-ee1d2f4b8030
+
+Also the class notes are useful:
+* https://github.com/Kevinoh47/class/tree/master/29-routing-and-composition
 
 ### Notes
 
