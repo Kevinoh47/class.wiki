@@ -8,7 +8,7 @@ My sandbox, with a working very simple example: https://codesandbox.io/s/9zk5071
 
 ## React CLass 31 - Badges Labels and Tags
 
-Requirements
+### Requirements
 
     Work in a fork of your “sass-design” repository in your github account
         Create components for <Badge />, <Chip />, and <Tag />
@@ -17,6 +17,7 @@ Requirements
 
 
 * https://mdbootstrap.com/docs/jquery/components/badges/
+* https://github.com/prakhar1989/react-tags
 
 my sandbox: 
 * https://codesandbox.io/s/l49129jr0z
