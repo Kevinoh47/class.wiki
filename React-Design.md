@@ -15,8 +15,11 @@ My sandbox, with a working very simple example: https://codesandbox.io/s/9zk5071
         These components should be setup with the correct props API so that they can accept information to display (text, numbers, state, etc)
         Use SASS Modules to provide custom styling (and options) with your components
 
-
+### Documentation
 * https://mdbootstrap.com/docs/jquery/components/badges/
+
+### Some implementations
+https://reactstrap.github.io/components/badge/
 * https://github.com/prakhar1989/react-tags
 
 my sandbox: 
