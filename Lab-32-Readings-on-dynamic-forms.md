@@ -24,6 +24,8 @@ React recommends using controlled rather than uncontrolled forms, since uncontro
 
 One question that I have: nearly all the examples I see on line use a line to bind the functions that manage state to the class. But in John's demos and classes, i don't believe he has used this more than once. Sometimes it seems necessary and sometimes not. In some of my work, if I comment this out, state isn't updated; in others it doesn't seem to matter. Why?
 
+**Answer:** the functions must be bound to state. Arrow functions, however, are bound to state automatically without the necessity of the binding statement. I think this is, ironically, due to arrow functions inheriting their context from the containing function, rather than from calling context, like regular functions.
+
 Here is a link to an article on Stateful vs Stateless React components: https://code.tutsplus.com/tutorials/stateful-vs-stateless-functional-components-in-react--cms-29541
 
 
