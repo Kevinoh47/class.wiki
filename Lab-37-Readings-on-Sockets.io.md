@@ -10,6 +10,9 @@
 
 The first two articles present compelling demo projects. The other links are documentation/code links for sockets.io and useful npm packages.
 
+And here is a useful article on namespaces for "rooms":
+* https://socket.io/docs/rooms-and-namespaces/#rooms
+
 With Sockets.IO, we are doing something different from our regular pattern of pulling data from the server to the client via requests. Instead, the server will push data to the client as it changes.
 
 This model works well for use cases such as gaming, chatting, and trading. This approach can also be used in normal apps, where its adoption makes those apps feel faster and more responsive. 
