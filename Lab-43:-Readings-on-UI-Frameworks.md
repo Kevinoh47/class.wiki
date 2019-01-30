@@ -38,3 +38,6 @@ For SPA (single page web apps) and client apps running in a browser. Not opninio
 
 ### Meteor
 A full stack solution for front end, back-end and database all roled into JS/
+
+## PHP Frameworks
+Funny, the article on this doesn't even mention Drupal, which is PHP-based and probably the 2nd largest PHP framework. Maybe because Drupal focuses on content management systems? Symfony is now used by Drupal. That and Laravel are of interest to me.
